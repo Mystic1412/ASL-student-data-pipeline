@@ -1,0 +1,9 @@
+# Ignore compiled executable folders
+dist/
+build/
+*.spec
+__pycache__/
+
+# Ignore raw data and final spreadsheets
+*.csv
+*.xlsx
